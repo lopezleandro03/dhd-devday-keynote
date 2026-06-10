@@ -1,0 +1,166 @@
+.contactDetails {
+  background: #ffffff;
+  flex-direction: column;
+  padding: 0;
+}
+
+.body {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  justify-content: flex-start;
+  gap: 0;
+  padding-top: 4rem;
+}
+
+.orb1 {
+  top: -10%;
+  right: -5%;
+  opacity: 0.05;
+}
+.orb2 {
+  bottom: -10%;
+  left: -5%;
+  opacity: 0.05;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.header h1 {
+  color: #0078d4;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.flenderLogoTop {
+  height: 2rem;
+  object-fit: contain;
+}
+
+/* Columns */
+.columns {
+  display: flex;
+  gap: 2.5rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.cardColumn {
+  flex: 0 0 40%;
+  display: flex;
+  align-items: stretch;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.infoColumn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 0;
+  gap: 0;
+}
+
+.infoColumn h2 {
+  color: #0078d4;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+
+.position,
+.department {
+  color: #0078d4;
+  font-size: 0.95rem;
+  margin: 0 0 0.15rem 0;
+  line-height: 1.4;
+}
+
+.addressBlock {
+  margin-top: 1.25rem;
+}
+
+.addressBlock p {
+  color: #0078d4;
+  font-size: 0.9rem;
+  margin: 0 0 0.1rem 0;
+  line-height: 1.4;
+}
+
+.contactBlock {
+  margin-top: 0.5rem;
+}
+
+.contactBlock p {
+  color: #0078d4;
+  font-size: 0.9rem;
+  margin: 0 0 0.1rem 0;
+  line-height: 1.4;
+}
+
+/* Bottom row */
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2rem;
+  padding: 1rem 0;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 0.5rem;
+}
+
+.website {
+  color: #0078d4;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.bottomLogos {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.linkedinIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: #0078d4;
+}
+
+.qrImage {
+  width: 20rem;
+  height: 20rem;
+  object-fit: contain;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+}
+
+.microsoftPlaceholder {
+  display: flex;
+  align-items: center;
+}
+
+.microsoftLogo {
+  width: 2.5rem;
+  height: 2.5rem;
+}

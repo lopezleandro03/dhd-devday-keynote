@@ -1,0 +1,203 @@
+.slide {
+  background: var(--bg-deep);
+  flex-direction: column;
+  padding: 0 0 44px 0;
+  overflow: hidden;
+}
+
+.body {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  min-height: 0;
+  gap: 1rem;
+}
+
+.orb1 {
+  width: 500px;
+  height: 500px;
+  top: -15%;
+  right: -10%;
+  background: radial-gradient(circle, var(--purple), transparent 70%);
+  opacity: 0.25;
+}
+
+.orb2 {
+  width: 600px;
+  height: 600px;
+  bottom: -20%;
+  left: -15%;
+  background: radial-gradient(circle, var(--green), transparent 70%);
+  opacity: 0.2;
+}
+
+/* Header */
+.header {
+  text-align: left;
+}
+
+.title {
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -1px;
+  margin: 0 0 0.3rem 0;
+  line-height: 1.1;
+  background: linear-gradient(135deg, var(--purple), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: clamp(15px, 1.5vw, 18px);
+  color: var(--text-muted);
+  margin: 0;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* Split layout */
+.splitLayout {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  min-height: 0;
+}
+
+.cardsPanel {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 0 0 auto;
+  max-width: 40%;
+}
+
+.eraGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.arrow {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--text);
+  opacity: 0.7;
+  text-shadow: 0 0 20px var(--purple);
+  flex-shrink: 0;
+  align-self: center;
+  margin-bottom: 3rem;
+}
+
+.eraCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 180px;
+  padding: 1rem 0.8rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.4s ease;
+}
+
+.eraCard:hover {
+  transform: translateY(-4px) scale(1.02);
+  border-color: var(--era-glow);
+  box-shadow: 0 0 40px -10px var(--era-glow),
+              0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.eraIcon {
+  font-size: 1.6rem;
+  line-height: 1;
+  filter: drop-shadow(0 0 12px var(--era-glow));
+}
+
+.eraLabel {
+  font-size: 1.3rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  text-shadow: 0 0 30px var(--era-glow);
+}
+
+.eraName {
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  text-align: center;
+}
+
+.eraDesc {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.4;
+  opacity: 0.8;
+  max-width: 160px;
+}
+
+.eraDate {
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  padding: 0.15rem 0.5rem;
+  background: rgba(63, 185, 80, 0.08);
+  border-radius: 99px;
+  border: 1px solid rgba(63, 185, 80, 0.15);
+}
+
+/* Example product badge */
+.exampleBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.exampleLogo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 6px var(--era-glow));
+}
+
+.exampleLabel {
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+/* Video panel */
+.videoPanel {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.video {
+  max-height: 65vh;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
